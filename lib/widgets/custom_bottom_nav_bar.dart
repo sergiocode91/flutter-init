@@ -39,6 +39,14 @@ class CustomBottomNavBar extends StatelessWidget {
           label: 'Home',
         ),
         BottomNavigationBarItem(
+          icon: Icon(LucideIcons.search),
+          label: 'Buscar',
+        ),
+        BottomNavigationBarItem(
+          icon: Icon(LucideIcons.heart),
+          label: 'Favoritos',
+        ),
+        BottomNavigationBarItem(
           icon: Padding(
             padding: EdgeInsets.only(top: 6, bottom: 2),
             child: Icon(LucideIcons.user),

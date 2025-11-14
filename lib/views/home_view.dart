@@ -5,14 +5,8 @@ class HomeView extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      backgroundColor: Color(0xFFF8FAFC),
-      body: const Center(
-        child: Text(
-          'Hello Flutter 👋',
-          style: TextStyle(fontSize: 20, fontWeight: FontWeight.w600),
-        ),
-      ),
+    return const Center(
+      child: Text('Home View 👋'),
     );
   }
 }
